@@ -72,11 +72,11 @@ using radar point cloud data.
 | Advanced Robotics | Franka FR3 simulation and control | ROS 2, C++, KDL |
 | Bachelor's Thesis | Remote control of a self-balancing vehicle | ESP32, C, I2C |
 | Hoverboard Hack | Reverse engineering and modification | Electronics, Embedded C |
-| Electronic Scale | Electronic measurement system | TODO |
+| Electronic Scale | Electronic measurement system | PCB making, SMD soldering, electronics |
 
 ---
 
 ## Contact
 
-- GitHub: [Your GitHub Profile](https://github.com/)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/)
+- [GitHub](https://github.com/Joa-Un)
+- [LinkedIn](https://www.linkedin.com/in/joakimunha/)
