@@ -1,103 +1,82 @@
-# Joakim Unha's Project Portfolio
-A collection of robotics, automation, embedded systems and electronics projects from university studies, research and personal development.
+# Joakim Unha
+### Robotics | Autonomous Systems | Embedded Software
 
-## **Wireless Sensor Box (WSB)**
+Master's student in Robotics at Tampere University.
+Interested in autonomous systems, robotic perception,
+computer vision, radar technologies and embedded software.
 
-!TODO thumbnail  
-**Project type:** University work project  
-**Technologies:** C, C++, Python, ESP32-C6, ROS 2, Wi-Fi, UDP, SPI, CAN
+---
 
-### **Overview**
+## Technical Interests
 
-The Wireless Sensor Box (WSB) is a modular wireless sensor system developed as part of a work project at Tampere University. Its purpose is to collect motion and sensor data from industrial equipment and transmit it wirelessly to a computer for further processing and integration with ROS 2-based systems.  
+- Robotics and Autonomous Systems
+- Computer Vision and 3D Perception
+- Embedded Systems and Electronics
+- ROS 2 and Robot Control
+- Radar and Sensor Technologies
 
-The system is built around an ESP32-C6 microcontroller and integrates a BNO086 inertial measurement unit (IMU), battery power supply and supporting electronics. The enclosure and mounting components were designed and manufactured using 3D printing.
+## Featured Projects
 
-#### **System Architecture**
+### Wireless Sensor Box (WSB)
+![WSB](assets/projects/WSB/thumbnail.jpg)
 
-The primary version of the sensor box uses an ESP32-C6 to acquire motion data from the BNO086 IMU over SPI. The microcontroller processes the incoming sensor data and transmits it over Wi-Fi using UDP packets.  
-A receiver node running on a laptop listens for incoming UDP packets, processes the received sensor measurements and publishes the data as ROS 2 topics. This makes the sensor measurements available to other ROS 2 nodes and applications.
+Modular wireless sensor system for industrial equipment
+using ESP32, IMU, CAN, Wi-Fi and ROS 2.
 
-#### **Data flow**
+**Technologies:** C, C++, Python, ESP32-C6, ROS 2, CAN
 
-1. Sensor acquisition: ESP32-C6 reads IMU measurements over SPI.  
-2. Data transmission: Sensor data is transmitted wirelessly over Wi-Fi using UDP.  
-3. Data reception: A Python-based receiver application running on a laptop receives the UDP packets.  
-4. ROS 2 integration: The receiver processes the data and publishes it to ROS 2 topics.  
+[View Project](projects/wireless-sensor-box/README.md)
 
-### **CAN Bus Version**
+---
 
-An alternative version of the sensor box was developed for CAN-bus sensors.  
+### Bosch Future Mobility Challenge
+![BFMC](assets/projects/BFMC/thumbnail.jpg)
 
-This version reads data from a SICK wire draw encoder and an IMU over CAN bus. The ESP32 receives and processes the CAN messages before forwarding the sensor data over Wi-Fi using UDP to a receiving computer.  
+Development and integration of an autonomous miniature
+vehicle for an international university competition.
 
-This architecture allows data from multiple sensor sources to be collected and integrated into the same ROS 2-based processing environment.  
+**Technologies:** Python, C++, Linux, ROS 2
 
-### **My Contributions & Skills Developed**
+[View Project](projects/bosch-future-mobility-challenge/README.md)
 
-- Embedded programming: Developed ESP32 firmware using C and ESP-IDF.
-- Sensor integration: Integrated BNO086 IMU communication over SPI and worked with CAN bus-based sensor interfaces.
-- Wireless communication: Implemented Wi-Fi communication and UDP-based data transmission.
-- ROS 2 integration: Developed receiver-side software for processing UDP packets and publishing sensor data as ROS 2 topics.
-- Software development: Worked with C, C++ and Python across embedded and computer-side applications.
-- Electronics design: Worked on electronic schematics, component selection and system integration.
-- Mechanical design: Designed and 3D-printed enclosures and mounting components.
+---
 
-### **Project Media**
+### Kanban Box Picker
+![Kanban Picker](assets/projects/KanbanPicker/thumbnail.jpg)
 
-Pictures and videos of the project.
+YOLO-based computer vision system for detecting,
+classifying and locating Kanban boxes for robotic picking.
 
-#### **System in Operation**
+**Technologies:** Python, YOLO, OpenCV, RealSense, ABB
 
-<video controls width="25%">
-  <source src="assets/projects/WSB/box_demo.mp4" 
-  type="video/mp4">
-</video>
+[View Project](projects/kanban-box-picker/README.md)
 
-#### System Overview TODO
+---
 
-<img
-  src="assets/projects/WSB/TODO.jpg"
-  alt="TODO"
-  width="25%">
-/>
+### Master's Thesis
+![Thesis](assets/projects/MastersThesis/thumbnail.jpg)
 
+Radar-based object detection and pose estimation
+using radar point cloud data.
 
-#### Hardware & Electronics
+**Research:** Radar, Robotics, 3D Perception
 
-TODO
+[View Project](projects/masters-thesis/README.md)
 
-#### Additional Images
+---
 
-TODO
+## Other Projects
 
-## Bosch Future Mobility Challenge
+| Project | Description | Technologies |
+|---|---|---|
+| Advanced Robotics | Franka FR3 simulation and control | ROS 2, C++, KDL |
+| Bachelor's Thesis | Remote control of a self-balancing vehicle | ESP32, C, I2C |
+| Hoverboard Hack | Reverse engineering and modification | Electronics, Embedded C |
+| Electronic Scale | Electronic measurement system | TODO |
 
-TODO  
+---
 
-## Master's Thesis
+## Contact
 
-TODO  
-
-## Robotics Project Work
-
-TODO  
-
-## Advanced Robotics -course Final Project
-
-TODO  
-
-## Smaller projects 
-
-### Bachelor's Thesis
-
-TODO  
-
-### Hoverboard hack (WIP)
-
-TODO
-
-### Electronic Scale
-
-TODO
-
+- GitHub: [Your GitHub Profile](https://github.com/)
+- LinkedIn: [Your LinkedIn](https://linkedin.com/)
