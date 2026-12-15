@@ -71,9 +71,8 @@ using radar point cloud data.
 |---|---|---|
 | [Robot Simulation](projects/smaller-projects/workpiece-loader-simulation/README.md)| Franka FR3 simulation and control | ROS 2, C++, KDL |
 | [Bachelor's Thesis](projects/bachelors-thesis/README.md) | Remote control of a self-balancing vehicle | ESP32, C, I2C |
-| [Hoverboard Hack](projects/smaller-projects/hoverboard-hack/README.md) | Reverse engineering and modification | Electronics, Embedded C |
 | [Digital Scale](projects/smaller-projects/digital-scale/README.md) | Electronic measurement system | PCB making, SMD soldering, electronics |
-
+| [Hoverboard Hack(WIP)](projects/smaller-projects/hoverboard-hack/README.md) | Reverse engineering and modification | Electronics, Embedded C |
 ---
 
 ## Contact

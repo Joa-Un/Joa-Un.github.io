@@ -5,7 +5,7 @@
 **Technologies:** C, C++, Python, ESP32-C6, ROS 2, Wi-Fi, UDP, SPI, CAN
 
 <img
-  src="assets/projects/wireless-sensor-box/thumbnail.jpg"
+  src="../../assets/projects/wireless-sensor-box/thumbnail.jpg"
   alt="thumbnail TODO"
   width="25%">
 </img>
@@ -53,14 +53,14 @@ Pictures and videos of the project.
 ##### **System in Operation**
 
 <video controls width="25%">
-  <source src="assets/projects/wireless-sensor-box/box_demo.mp4" 
+  <source src="../../assets/projects/wireless-sensor-box/box_demo.mp4" 
   type="video/mp4">
 </video>
 
 ##### System Overview TODO
 
 <img
-  src="assets/projects/wireless-sensor-box/TODO.jpg"
+  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
   alt="TODO"
   width="25%">
 </img>
@@ -68,7 +68,7 @@ Pictures and videos of the project.
 ##### Hardware & Electronics
 
 <img
-  src="assets/projects/wireless-sensor-box/TODO.jpg"
+  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
   alt="TODO"
   width="25%">
 </img>
@@ -76,7 +76,7 @@ Pictures and videos of the project.
 ##### Additional Images
 
 <img
-  src="assets/projects/wireless-sensor-box/TODO.jpg"
+  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
   alt="TODO"
   width="25%">
 </img>

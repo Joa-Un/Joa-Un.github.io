@@ -4,7 +4,7 @@
 **Technologies:** Python, C++, Linux, ROS 2, Embedded Systems, Sensors, Computer Vision, Git
 
 <img
-  src="assets/projects/bosch-future-mobility-challenge/TODO.jpg"
+  src="../../assets/projects/bosch-future-mobility-challenge/TODO.jpg"
   alt="TODO"
   width="25%">
 </img>
@@ -14,6 +14,4 @@ The Bosch Future Mobility Challenge (BFMC) is an international university compet
 
 The project combines robotics, embedded systems, sensor integration, computer vision and autonomous navigation. It provides practical experience in developing a complete autonomous vehicle system, from individual hardware components to integrated autonomous functionality.
 
-My responsibilities:
-
-TODO: more
+My responsibilities: TODO
