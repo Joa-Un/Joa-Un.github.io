@@ -18,7 +18,7 @@ computer vision, radar technologies and embedded software.
 ## Featured Projects
 
 ### Wireless Sensor Box (WSB)
-![WSB TODO](assets/projects/WSB/thumbnail.jpg)
+![WSB TODO](assets/projects/wireless-sensor-box/thumbnail.jpg)
 
 Modular wireless sensor system for industrial equipment
 using ESP32, IMU, CAN, Wi-Fi and ROS 2.
@@ -30,7 +30,7 @@ using ESP32, IMU, CAN, Wi-Fi and ROS 2.
 ---
 
 ### Bosch Future Mobility Challenge (in progress)
-![BFMC TODO](assets/projects/BFMC/thumbnail.jpg)
+![BFMC TODO](assets/projects/bosch-future-mobility-challenge/thumbnail.jpg)
 
 Development and integration of an autonomous miniature
 vehicle for an international university competition.
@@ -42,7 +42,7 @@ vehicle for an international university competition.
 ---
 
 ### Kanban Box Picker (in progress)
-![Kanban Picker TODO](assets/projects/KanbanPicker/thumbnail.jpg)
+![Kanban Picker TODO](assets/projects/kanban-box-picker/thumbnail.jpg)
 
 YOLO-based computer vision system for detecting,
 classifying and locating Kanban boxes for robotic picking.
@@ -54,7 +54,7 @@ classifying and locating Kanban boxes for robotic picking.
 ---
 
 ### Master's Thesis(in progress)
-![Thesis TODO](assets/projects/MastersThesis/thumbnail.jpg)
+![Thesis TODO](assets/projects/masters-thesis/thumbnail.jpg)
 
 Radar-based object detection and pose estimation
 using radar point cloud data.
@@ -69,10 +69,10 @@ using radar point cloud data.
 
 | Project | Description | Technologies |
 |---|---|---|
-| Advanced Robotics | Franka FR3 simulation and control | ROS 2, C++, KDL |
-| Bachelor's Thesis | Remote control of a self-balancing vehicle | ESP32, C, I2C |
-| Hoverboard Hack | Reverse engineering and modification | Electronics, Embedded C |
-| Electronic Scale | Electronic measurement system | PCB making, SMD soldering, electronics |
+| [Robot Simulation](projects/smaller-projects/workpiece-loader-simulation/README.md)| Franka FR3 simulation and control | ROS 2, C++, KDL |
+| [Bachelor's Thesis](projects/bachelors-thesis/README.md) | Remote control of a self-balancing vehicle | ESP32, C, I2C |
+| [Hoverboard Hack](projects/smaller-projects/hoverboard-hack/README.md) | Reverse engineering and modification | Electronics, Embedded C |
+| [Digital Scale](projects/smaller-projects/digital-scale/README.md) | Electronic measurement system | PCB making, SMD soldering, electronics |
 
 ---
 
