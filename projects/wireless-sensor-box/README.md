@@ -58,8 +58,7 @@ Pictures and videos of the project.
   src="assets/projects/WSB/TODO.jpg"
   alt="TODO"
   width="25%">
-/>
-
+</img>
 
 #### Hardware & Electronics
 
