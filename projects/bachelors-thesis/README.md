@@ -7,7 +7,7 @@
 <img
   src="../../assets/projects/bachelors_thesis/thumbnail.jpg"
   alt="Citybot Offroad Self-balance"
-  width="10%">
+  width="25%">
 </img>
 
 #### Overview
@@ -19,7 +19,7 @@ The proposed approach involves integrating an ESP32 microcontroller between the 
 <img
   src="../../assets/projects/bachelors_thesis/system.jpg"
   alt="Testing setup"
-  width="10%">
+  width="25%">
 </img>
 
 #### Development & Implementation

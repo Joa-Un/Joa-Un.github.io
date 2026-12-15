@@ -3,6 +3,12 @@
 **Project type:** University course project
 **Technologies:** C++, Python, ROS 2, Gazebo, Franka FR3, KDL, Eigen, Robot Kinematics, Motion Planning
 
+<img
+  src="assets/projects/workpiece-simulator/TODO.jpg"
+  alt="TODO"
+  width="25%">
+</img>
+
 #### Overview
 
 Developed a simulated autonomous robotic system for workpiece loading using a Franka FR3 robotic manipulator.
@@ -27,3 +33,9 @@ Developed a modular ROS 2 simulation framework for autonomous workpiece handling
 The project provided practical experience in robotic manipulation, robot kinematics, motion planning, obstacle avoidance, ROS 2 system architecture and simulation-based development.
 
 Additional experience was gained in integrating multiple robotics software components into a larger autonomous robotic system.
+
+<img
+  src="assets/projects/workpiece-simulator/TODO.jpg"
+  alt="TODO"
+  width="25%">
+</img>

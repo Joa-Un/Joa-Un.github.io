@@ -1,9 +1,15 @@
-## Master's Thesis
+### Master's Thesis
 
 **Project type:** Master's Thesis – Robotics
 **Research area:** Radar-based Object Detection and Pose Estimation
 
-Overview
+<img
+  src="assets/projects/masters-thesis/TODO.jpg"
+  alt="TODO"
+  width="25%">
+</img>
+
+#### Overview
 
 The thesis focuses on investigating the use of radar point clouds for object detection and pose estimation in robotic applications. The research explores how radar sensing can be used to identify objects and estimate their positions and orientations in 3D space.
 

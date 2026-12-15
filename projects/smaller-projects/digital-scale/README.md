@@ -6,7 +6,7 @@
 <img
   src="../../../assets/projects/digital-scale/thumbnail.jpg"
   alt="thumbnail"
-  width="10%">
+  width="25%">
 </img>
 
 #### Overview
@@ -34,29 +34,29 @@ The project provided hands-on experience in PCB fabrication, chemical etching, S
 <img
   src="../../../assets/projects/digital-scale/copper-clad-board.jpg"
   alt="copper-clad board"
-  width="10%">
+  width="25%">
 </img>
 
 <img
   src="../../../assets/projects/digital-scale/chemicals.jpg"
   alt="chemicals"
-  width="10%">
+  width="25%">
 </img>
 
 <img
   src="../../../assets/projects/digital-scale/pcb-film.jpg"
   alt="pcb film"
-  width="10%">
+  width="25%">
 </img>
 
 <img
   src="../../../assets/projects/digital-scale/pcb.jpg"
   alt="pcb"
-  width="10%">
+  width="25%">
 </img>
 
 <img
   src="../../../assets/projects/digital-scale/soldering.jpg"
   alt="soldering"
-  width="10%">
+  width="25%">
 </img>
