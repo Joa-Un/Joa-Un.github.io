@@ -6,7 +6,7 @@
 <img
   src="../../../assets/projects/workpiece-simulator/thumbnail.png"
   alt="Thumbnail"
-  width="25%">
+  width="75%">
 </img>
 
 #### Overview
