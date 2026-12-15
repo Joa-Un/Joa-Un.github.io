@@ -1,6 +1,6 @@
 ### Bosch Future Mobility Challenge (BFMC)
 
-**Project type:** International university robotics competition
+**Project type:** International university robotics competition  
 **Technologies:** Python, C++, Linux, ROS 2, Embedded Systems, Sensors, Computer Vision, Git
 
 <img

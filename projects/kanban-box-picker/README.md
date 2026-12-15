@@ -1,6 +1,6 @@
 ## Robotics Project Work
 
-**Project type:** University course project
+**Project type:** University course project  
 **Technologies:** Python, YOLOv8, YOLO11, OpenCV, Intel RealSense D555, Computer Vision, 3D Vision, ABB Robotics
 
 The project focuses on developing a computer vision system for autonomous picking of Kanban boxes using an industrial robotic manipulator. The objective is to detect, classify and estimate the position and orientation of differently sized boxes placed on a trolley, enabling a robot to identify suitable picking locations.

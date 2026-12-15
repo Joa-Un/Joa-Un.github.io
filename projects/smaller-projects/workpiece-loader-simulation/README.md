@@ -1,6 +1,6 @@
 ### Autonomous Workpiece Loading Simulation
 
-**Project type:** University course project
+**Project type:** University course project  
 **Technologies:** C++, Python, ROS 2, Gazebo, Franka FR3, KDL, Eigen, Robot Kinematics, Motion Planning
 
 <img

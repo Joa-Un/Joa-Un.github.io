@@ -2,7 +2,7 @@
 
 **Thesis:** Remote Control of a Two-Wheeled Self-Balancing Vehicle via Accelerometer Data Manipulation  
 **Project type:** Bachelor's Thesis – Tampere University  
-**Technologies:** C, ESP32, Arduino IDE, I2C, MPU-6050, Embedded Systems, Logic Analyzer
+**Technologies:** C, ESP32, Arduino IDE, I2C, MPU-6050, Embedded Systems, Logic Analyzer  
 
 <img
   src="../../assets/projects/bachelors_thesis/thumbnail.jpg"

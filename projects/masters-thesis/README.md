@@ -1,6 +1,6 @@
 ### Master's Thesis
 
-**Project type:** Master's Thesis – Robotics
+**Project type:** Master's Thesis – Robotics  
 **Research area:** Radar-based Object Detection and Pose Estimation
 
 <img
