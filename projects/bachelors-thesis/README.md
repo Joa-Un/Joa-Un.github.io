@@ -4,11 +4,23 @@
 **Project type:** Bachelor's Thesis – Tampere University  
 **Technologies:** C, ESP32, Arduino IDE, I2C, MPU-6050, Embedded Systems, Logic Analyzer
 
+<img
+  src="../../assets/projects/bachelors_thesis/thumbnail.jpg"
+  alt="Citybot Offroad Self-balance"
+  width="10%">
+</img>
+
 #### Overview
 
 The thesis investigates the feasibility of remotely controlling a two-wheeled self-balancing vehicle (Citybot Offroad Self-Balance) without permanently modifying its original hardware or firmware.
 
 The proposed approach involves integrating an ESP32 microcontroller between the vehicle's MPU-6050 inertial measurement unit (IMU) and its main Atmega32 microcontroller. By intercepting and manipulating accelerometer data over the I2C bus, the system aims to influence the vehicle's built-in balancing controller and enable remote movement.
+
+<img
+  src="../../assets/projects/bachelors_thesis/system.jpg"
+  alt="Testing setup"
+  width="10%">
+</img>
 
 #### Development & Implementation
 
