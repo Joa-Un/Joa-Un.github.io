@@ -18,7 +18,7 @@ computer vision, radar technologies and embedded software.
 ## Featured Projects
 
 ### Wireless Sensor Box (WSB)
-![WSB](assets/projects/WSB/thumbnail.jpg)
+![WSB TODO](assets/projects/WSB/thumbnail.jpg)
 
 Modular wireless sensor system for industrial equipment
 using ESP32, IMU, CAN, Wi-Fi and ROS 2.
@@ -29,8 +29,8 @@ using ESP32, IMU, CAN, Wi-Fi and ROS 2.
 
 ---
 
-### Bosch Future Mobility Challenge
-![BFMC](assets/projects/BFMC/thumbnail.jpg)
+### Bosch Future Mobility Challenge (in progress)
+![BFMC TODO](assets/projects/BFMC/thumbnail.jpg)
 
 Development and integration of an autonomous miniature
 vehicle for an international university competition.
@@ -41,8 +41,8 @@ vehicle for an international university competition.
 
 ---
 
-### Kanban Box Picker
-![Kanban Picker](assets/projects/KanbanPicker/thumbnail.jpg)
+### Kanban Box Picker (in progress)
+![Kanban Picker TODO](assets/projects/KanbanPicker/thumbnail.jpg)
 
 YOLO-based computer vision system for detecting,
 classifying and locating Kanban boxes for robotic picking.
@@ -53,8 +53,8 @@ classifying and locating Kanban boxes for robotic picking.
 
 ---
 
-### Master's Thesis
-![Thesis](assets/projects/MastersThesis/thumbnail.jpg)
+### Master's Thesis(in progress)
+![Thesis TODO](assets/projects/MastersThesis/thumbnail.jpg)
 
 Radar-based object detection and pose estimation
 using radar point cloud data.
