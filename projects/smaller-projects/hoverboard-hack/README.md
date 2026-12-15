@@ -4,8 +4,8 @@
 **Technologies:** Hoverboard Motors, Embedded Systems, Robotics
 
 <img
-  src="assets/projects/hoberboard-hack/thumbnail.png"
-  alt="thumbnail TODO"
+  src="assets/projects/hoverboard-hack/thumbnail.png"
+  alt="thumbnail"
   width="25%">
 </img>
 
@@ -26,7 +26,7 @@ The project was based on the [Hoverboard Firmware Hack Gen2](https://github.com/
 The robot's body was started, but further development was put on hold due to the need for a replacement battery.
 
 <img
-  src="assets/projects/hoberboard-hack/new-chassis.jpg"
+  src="assets/projects/hoverboard-hack/new-chassis.jpg"
   alt="chassis"
   width="25%">
 </img>
