@@ -6,7 +6,7 @@
 
 <img
   src="../../assets/projects/wireless-sensor-box/thumbnail.jpg"
-  alt="thumbnail TODO"
+  alt="thumbnail"
   width="25%">
 </img>
 
@@ -50,33 +50,9 @@ This architecture allows data from multiple sensor sources to be collected and i
 
 Pictures and videos of the project.
 
-##### **System in Operation**
+##### **Gyroscope data in ROS2**
 
 <video controls width="25%">
-  <source src="../../assets/projects/wireless-sensor-box/box_demo.mp4" 
+  <source src="../../assets/projects/wireless-sensor-box/wsb_video.mp4" 
   type="video/mp4">
 </video>
-
-##### System Overview TODO
-
-<img
-  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
-  alt="TODO"
-  width="25%">
-</img>
-
-##### Hardware & Electronics
-
-<img
-  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
-  alt="TODO"
-  width="25%">
-</img>
-
-##### Additional Images
-
-<img
-  src="../../assets/projects/wireless-sensor-box/TODO.jpg"
-  alt="TODO"
-  width="25%">
-</img>
