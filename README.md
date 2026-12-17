@@ -1,21 +1,11 @@
 # Joakim Unha
 ### Robotics | Autonomous Systems | Embedded Software
 
-Master's student in Robotics at Tampere University.
+Master's student in Robotics at Tampere University.  
 Interested in autonomous systems, robotic perception,
 computer vision, radar technologies and embedded software.
 
----
-
-## Technical Interests
-
-- Robotics and Autonomous Systems
-- Computer Vision and 3D Perception
-- Embedded Systems and Electronics
-- ROS 2 and Robot Control
-- Radar and Sensor Technologies
-
-## Featured Projects
+## Projects
 
 ### Wireless Sensor Box (WSB)
 <img
