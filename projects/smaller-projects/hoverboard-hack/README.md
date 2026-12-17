@@ -13,7 +13,7 @@
 
 Started developing a mobile robot using components salvaged from an electric hoverboard. The original idea was to build either a self-balancing robot or a small vehicle using the hoverboard's motors and electronics.
 
-The project was based on the [Hoverboard Firmware Hack Gen2](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2/tree/master/HoverBoardGigaDevice), which provides an alternative firmware approach for controlling hoverboard hardware.
+The project was based on the [Hoverboard Firmware Hack Gen2](https://github.com/flo199213/Hoverboard-Firmware-Hack-Gen2/tree/master), which provides an alternative firmware approach for controlling hoverboard hardware.
 
 #### Development & Implementation
 
