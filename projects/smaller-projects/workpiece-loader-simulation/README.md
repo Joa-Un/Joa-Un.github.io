@@ -29,12 +29,4 @@ The project focuses on developing a modular ROS 2 architecture that integrates r
 
 Developed a modular ROS 2 simulation framework for autonomous workpiece handling and alignment using a Franka FR3 robot.
 
-The project provided practical experience in robotic manipulation, robot kinematics, motion planning, obstacle avoidance, ROS 2 system architecture and simulation-based development.
-
-Additional experience was gained in integrating multiple robotics software components into a larger autonomous robotic system.
-
-<img
-  src="../../../assets/projects/workpiece-simulator/TODO.jpg"
-  alt="TODO"
-  width="25%">
-</img>
+The project provided practical experience in robotic manipulation, robot kinematics, motion planning, obstacle avoidance, ROS 2 system architecture and simulation-based development.  
