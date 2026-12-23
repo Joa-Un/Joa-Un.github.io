@@ -23,7 +23,7 @@ using ESP32, IMU, CAN, Wi-Fi and ROS 2.
 
 ---
 
-### Bosch Future Mobility Challenge (in progress)
+### Bosch Future Mobility Challenge 2027
 <img
   src="/assets/projects/bosch-future-mobility-challenge/LOGO_BLUE.jpg"
   alt="logo"
@@ -33,7 +33,7 @@ using ESP32, IMU, CAN, Wi-Fi and ROS 2.
 Development and integration of an autonomous miniature
 vehicle for an international university competition.
 
-**Technologies:** Python, C++, Linux, ROS 2
+**Technologies:** Computer Vision, Python, Linux, ROS 2
 
 [View Project](projects/bosch-future-mobility-challenge/README.md)
 
@@ -49,7 +49,7 @@ vehicle for an international university competition.
 YOLO-based computer vision system for detecting,
 classifying and locating Kanban boxes for robotic picking.
 
-**Technologies:** Python, YOLO, OpenCV, RealSense, ABB
+**Technologies:** Python, Computer Vision, OpenCV, RealSense, ABB
 
 [View Project](projects/kanban-box-picker/README.md)
 
@@ -61,7 +61,7 @@ classifying and locating Kanban boxes for robotic picking.
 Radar-based object detection and pose estimation
 using radar point cloud data.
 
-**Research:** Radar, Robotics, 3D Perception
+**Research:** Radar, Lidar, TOF-camera, Robotics, 3D Perception, Pose estimation
 
 [View Project](projects/masters-thesis/README.md)
 
