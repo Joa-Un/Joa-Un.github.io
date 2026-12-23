@@ -4,7 +4,7 @@
 **Research area:** Radar-based Object Detection and Pose Estimation
 
 <img
-  src="../../assets/projects/masters-thesis/thumbnail.jpg"
+  src="../../assets/projects/masters-thesis/.jpg"
   alt="thumbnail TODO"
   width="25%">
 </img>
