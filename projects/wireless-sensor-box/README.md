@@ -2,7 +2,7 @@
 ### **Wireless Sensor Box**
 
 **Project type:** Work project  
-**Technologies:** C, C++, Python, ESP32-C6, ROS 2, Wi-Fi, UDP, SPI, CAN
+**Technologies:** C, C++, Python, ESP32-C6, ROS 2, Wi-Fi, UDP, SPI, CAN, 3D-modelling, 3D-printing
 
 <img
   src="../../assets/projects/wireless-sensor-box/thumbnail.jpg"
@@ -14,7 +14,8 @@
 
 The Wireless Sensor Box (WSB) is a modular wireless sensor system developed as part of a work project at Tampere University. Its purpose is to collect motion and sensor data from industrial equipment and transmit it wirelessly to a computer for further processing and integration with ROS 2-based systems.  
 
-The system is built around an ESP32-C6 microcontroller and integrates a BNO086 inertial measurement unit (IMU), battery power supply and supporting electronics. The enclosure and mounting components were designed and manufactured using 3D printing.
+The system is built around an ESP32-C6 microcontroller and integrates a BNO086 inertial measurement unit (IMU), battery power supply and supporting electronics. The enclosure and mounting components were designed and manufactured using 3D printing.  
+Newer version of the project includes a 3D-modelled and -printed chassis with a clear box lid.  
 
 ##### **System Architecture**
 
@@ -51,4 +52,12 @@ This architecture allows data from multiple sensor sources to be collected and i
 Pictures and videos of the project.
 
 ##### **Gyroscope data in ROS2**
-[![Watch the demonstration](https://youtu.be/P-mZo09zaeE.jpg)](https://youtu.be/P-mZo09zaeE)
+[![Watch the demonstration](https://img.youtube.com/vi/P-mZo09zaeE/maxresdefault.jpg)](https://youtu.be/P-mZo09zaeE)
+
+##### **Newer version (WIP)**
+
+<img
+  src="../../assets/projects/wireless-sensor-box/ver2.0.jpg"
+  alt="thumbnail"
+  width="25%">
+</img>
