@@ -51,8 +51,4 @@ This architecture allows data from multiple sensor sources to be collected and i
 Pictures and videos of the project.
 
 ##### **Gyroscope data in ROS2**
-
-<video controls width="25%">
-  <source src="../../assets/projects/wireless-sensor-box/wsb_video.mp4" 
-  type="video/mp4">
-</video>
+[![Watch the demonstration](https://youtu.be/P-mZo09zaeE.jpg)](https://youtu.be/P-mZo09zaeE)
