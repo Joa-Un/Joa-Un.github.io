@@ -4,98 +4,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Joakim Unha - Robotics, autonomous systems, computer vision and embedded software portfolio.">
-    <title>Joakim Unha | Robotics Engineer</title>
+
+    <meta name="description"
+          content="Joakim Unha - Robotics, autonomous systems, computer vision and embedded software.">
+
+    <title>Joakim Unha | Robotics</title>
+
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
 <header class="navbar">
-    <div class="nav-container">
-        <a href="#" class="logo">JU<span>.</span></a>
+    <div class="container nav-container">
+        <a href="#" class="site-name">Joakim Unha</a>
 
         <nav>
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
-            <a href="#contact" class="nav-contact">Contact ↗</a>
+            <a href="#contact">Contact</a>
         </nav>
     </div>
 </header>
 
 <main>
 
-    <!-- HERO -->
-    <section class="hero container" id="about">
-        <div class="hero-content">
-            <span class="eyebrow">
-                ROBOTICS · AUTONOMOUS SYSTEMS · ENGINEERING
-            </span>
+    <!-- ABOUT -->
+    <section class="section container" id="about">
 
-            <h1>
-                Hi, I'm Joakim.<br>
-                I build <span class="accent">intelligent systems.</span>
-            </h1>
+        <div class="intro">
+            <h1>Robotics | Autonomous Systems | Embedded Software</h1>
 
-            <p class="hero-description">
-                Master's student in Robotics at Tampere University,
-                interested in autonomous systems, robotic perception,
+            <p>
+                Master's student in Robotics at Tampere University.
+                Interested in autonomous systems, robotic perception,
                 computer vision, radar technologies and embedded software.
             </p>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="button button-primary">
-                    Explore my projects ↓
-                </a>
+            <div class="social-links">
+                <a href="https://github.com/Joa-Un"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
                 <a href="https://www.linkedin.com/in/joakimunha/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="button button-secondary">
-                    LinkedIn ↗
-                </a>
-            </div>
-
-            <div class="hero-meta">
-                <span><span class="status-dot"></span> Based in Finland</span>
-                <span>Robotics & Embedded Systems</span>
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
             </div>
         </div>
 
-        <div class="hero-visual">
-            <div class="visual-card">
-                <div class="visual-top">
-                    <span>ENGINEERING FOCUS</span>
-                    <span class="visual-indicator">●</span>
-                </div>
-
-                <div class="visual-symbol">⌘</div>
-
-                <div class="visual-lines">
-                    <div class="visual-line long"></div>
-                    <div class="visual-line medium"></div>
-                    <div class="visual-line short"></div>
-                </div>
-
-                <div class="visual-tags">
-                    <span>ROS 2</span>
-                    <span>Python</span>
-                    <span>C++</span>
-                    <span>Computer Vision</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ABOUT -->
-    <section class="section container">
         <div class="section-heading">
             <span class="section-label">01 / ABOUT</span>
-            <h2>Engineering through practical projects.</h2>
+            <h2>Background</h2>
         </div>
 
         <div class="about-grid">
-            <div class="about-main">
+            <div class="about-text">
                 <p>
                     I am a Robotics master's student at Tampere University
                     with a background in Automation Engineering.
@@ -106,7 +68,7 @@
 
                 <p>
                     Through academic and personal projects, I have gained
-                    hands-on experience in robotics, computer vision,
+                    practical experience in robotics, computer vision,
                     embedded systems, sensor integration and software
                     development.
                 </p>
@@ -119,38 +81,39 @@
             </div>
 
             <div class="about-details">
-                <div class="detail-item">
+                <div class="detail">
                     <span>EDUCATION</span>
                     <strong>M.Sc. Robotics</strong>
                     <small>Tampere University</small>
                 </div>
 
-                <div class="detail-item">
+                <div class="detail">
                     <span>BACKGROUND</span>
                     <strong>Automation Engineering</strong>
                     <small>Bachelor's degree</small>
                 </div>
 
-                <div class="detail-item">
+                <div class="detail">
                     <span>LOCATION</span>
                     <strong>Tampere, Finland</strong>
-                    <small>Finland</small>
                 </div>
             </div>
         </div>
+
     </section>
 
 
     <!-- PROJECTS -->
     <section class="section projects-section" id="projects">
+
         <div class="container">
 
             <div class="section-heading">
                 <span class="section-label">02 / SELECTED WORK</span>
                 <h2>Projects</h2>
                 <p>
-                    A selection of robotics, embedded systems and
-                    autonomous technology projects.
+                    Selected academic and personal projects in robotics,
+                    autonomous systems and embedded engineering.
                 </p>
             </div>
 
@@ -158,18 +121,18 @@
 
                 <!-- WIRELESS SENSOR BOX -->
                 <article class="project-card">
-                    <a class="project-image"
-                       href="projects/wireless-sensor-box/README.md">
+
+                    <a href="projects/wireless-sensor-box/"
+                       class="project-image">
                         <img
                             src="assets/projects/wireless-sensor-box/thumbnail.jpg"
-                            alt="Wireless Sensor Box prototype">
-                        <span class="image-arrow">↗</span>
+                            alt="Wireless Sensor Box">
                     </a>
 
                     <div class="project-content">
-                        <div class="project-category">
+                        <span class="category">
                             EMBEDDED SYSTEMS · WIRELESS COMMUNICATION
-                        </div>
+                        </span>
 
                         <h3>Wireless Sensor Box (WSB)</h3>
 
@@ -178,7 +141,7 @@
                             equipment using ESP32, IMU, CAN, Wi-Fi and ROS 2.
                         </p>
 
-                        <div class="tech-list">
+                        <div class="tags">
                             <span>C</span>
                             <span>C++</span>
                             <span>Python</span>
@@ -188,27 +151,28 @@
                         </div>
 
                         <a class="project-link"
-                           href="projects/wireless-sensor-box/README.md">
-                            View project <span>↗</span>
+                           href="projects/wireless-sensor-box/">
+                            View project →
                         </a>
                     </div>
+
                 </article>
 
 
                 <!-- BOSCH BFMC -->
                 <article class="project-card">
-                    <a class="project-image logo-image"
-                       href="projects/bosch-future-mobility-challenge/README.md">
+
+                    <a href="projects/bosch-future-mobility-challenge/"
+                       class="project-image logo-image">
                         <img
                             src="assets/projects/bosch-future-mobility-challenge/LOGO_BLUE.jpg"
-                            alt="Bosch Future Mobility Challenge logo">
-                        <span class="image-arrow">↗</span>
+                            alt="Bosch Future Mobility Challenge">
                     </a>
 
                     <div class="project-content">
-                        <div class="project-category">
+                        <span class="category">
                             AUTONOMOUS SYSTEMS · ROBOTICS
-                        </div>
+                        </span>
 
                         <h3>Bosch Future Mobility Challenge</h3>
 
@@ -218,7 +182,7 @@
                             university robotics competition.
                         </p>
 
-                        <div class="tech-list">
+                        <div class="tags">
                             <span>Computer Vision</span>
                             <span>Python</span>
                             <span>C++</span>
@@ -227,27 +191,28 @@
                         </div>
 
                         <a class="project-link"
-                           href="projects/bosch-future-mobility-challenge/README.md">
-                            View project <span>↗</span>
+                           href="projects/bosch-future-mobility-challenge/">
+                            View project →
                         </a>
                     </div>
+
                 </article>
 
 
-                <!-- ABB KANBAN -->
+                <!-- ABB KANBAN BOX PICKER -->
                 <article class="project-card">
-                    <a class="project-image"
-                       href="projects/kanban-box-picker/README.md">
+
+                    <a href="projects/kanban-box-picker/"
+                       class="project-image">
                         <img
                             src="assets/projects/kanban-box-picker/abb-robot.jpg"
-                            alt="ABB robotic Kanban box picking system">
-                        <span class="image-arrow">↗</span>
+                            alt="ABB Kanban Box Picker">
                     </a>
 
                     <div class="project-content">
-                        <div class="project-category">
+                        <span class="category">
                             COMPUTER VISION · INDUSTRIAL ROBOTICS
-                        </div>
+                        </span>
 
                         <h3>ABB Kanban Box Picker</h3>
 
@@ -257,7 +222,7 @@
                             robotic picking.
                         </p>
 
-                        <div class="tech-list">
+                        <div class="tags">
                             <span>Python</span>
                             <span>YOLO</span>
                             <span>OpenCV</span>
@@ -266,31 +231,32 @@
                         </div>
 
                         <a class="project-link"
-                           href="projects/kanban-box-picker/README.md">
-                            View project <span>↗</span>
+                           href="projects/kanban-box-picker/">
+                            View project →
                         </a>
                     </div>
+
                 </article>
 
 
-                <!-- MASTERS THESIS -->
+                <!-- MASTER'S THESIS -->
                 <article class="project-card">
-                    <a class="project-image"
-                       href="projects/masters-thesis/README.md">
+
+                    <a href="projects/masters-thesis/"
+                       class="project-image">
                         <img
                             src="assets/projects/masters-thesis/thumbnail.jpg"
                             alt="Radar point cloud research">
-                        <span class="image-arrow">↗</span>
                     </a>
 
                     <div class="project-content">
-                        <div class="project-category">
+                        <span class="category">
                             RESEARCH · 3D PERCEPTION
-                        </div>
+                        </span>
 
                         <h3>Master's Thesis</h3>
 
-                        <span class="project-status">IN PROGRESS</span>
+                        <span class="status">IN PROGRESS</span>
 
                         <p>
                             Radar-based object detection and pose estimation
@@ -298,7 +264,7 @@
                             in cross-modal sensor fusion.
                         </p>
 
-                        <div class="tech-list">
+                        <div class="tags">
                             <span>Radar</span>
                             <span>LiDAR</span>
                             <span>ToF Camera</span>
@@ -307,93 +273,81 @@
                         </div>
 
                         <a class="project-link"
-                           href="projects/masters-thesis/README.md">
-                            View project <span>↗</span>
+                           href="projects/masters-thesis/">
+                            View project →
                         </a>
                     </div>
+
                 </article>
 
             </div>
         </div>
+
     </section>
 
 
     <!-- OTHER PROJECTS -->
     <section class="section container">
+
         <div class="section-heading">
-            <span class="section-label">03 / MORE WORK</span>
+            <span class="section-label">03 / ADDITIONAL WORK</span>
             <h2>Other projects</h2>
         </div>
 
         <div class="other-projects">
 
-            <a href="projects/smaller-projects/workpiece-loader-simulation/README.md"
-               class="other-project">
+            <div class="other-project">
                 <div>
-                    <span class="other-category">ROBOTICS · SIMULATION</span>
-                    <h3>Franka FR3 Robot Simulation</h3>
+                    <h3>Franka FR3 Robot Simulation and Control</h3>
                     <p>Robot simulation, kinematics and control.</p>
-                    <span class="other-tech">ROS 2 · C++ · KDL</span>
+                    <span>ROS 2 · C++ · KDL</span>
                 </div>
-                <span class="other-arrow">↗</span>
-            </a>
+            </div>
 
-            <a href="projects/bachelors-thesis/README.md"
-               class="other-project">
+            <div class="other-project">
                 <div>
-                    <span class="other-category">THESIS · EMBEDDED SYSTEMS</span>
                     <h3>Bachelor's Thesis</h3>
                     <p>Remote control of a self-balancing vehicle.</p>
-                    <span class="other-tech">ESP32 · C · I2C</span>
+                    <span>ESP32 · C · I2C</span>
                 </div>
-                <span class="other-arrow">↗</span>
-            </a>
+            </div>
 
-            <a href="projects/smaller-projects/digital-scale/README.md"
-               class="other-project">
+            <div class="other-project">
                 <div>
-                    <span class="other-category">ELECTRONICS · HARDWARE</span>
                     <h3>Digital Scale</h3>
-                    <p>Electronic measurement system and PCB design.</p>
-                    <span class="other-tech">PCB Design · SMD · Electronics</span>
+                    <p>Electronic measurement system and PCB making.</p>
+                    <span>PCB Design · SMD · Electronics</span>
                 </div>
-                <span class="other-arrow">↗</span>
-            </a>
+            </div>
 
-            <a href="projects/smaller-projects/hoverboard-hack/README.md"
-               class="other-project">
+            <div class="other-project">
                 <div>
-                    <span class="other-category">REVERSE ENGINEERING</span>
                     <h3>Hoverboard Hack</h3>
                     <p>Reverse engineering and modification of electronics.</p>
-                    <span class="other-tech">Electronics · Embedded C</span>
+                    <span>Electronics · Embedded C</span>
                 </div>
-                <span class="other-arrow">↗</span>
-            </a>
+            </div>
 
         </div>
+
     </section>
 
 
     <!-- SKILLS -->
     <section class="section skills-section" id="skills">
+
         <div class="container">
 
             <div class="section-heading">
                 <span class="section-label">04 / EXPERTISE</span>
                 <h2>Technical skills</h2>
-                <p>
-                    Technologies and tools used across my projects
-                    and studies.
-                </p>
             </div>
 
             <div class="skills-grid">
 
                 <div class="skill-group">
-                    <div class="skill-icon">01</div>
-                    <h3>Robotics & Software</h3>
-                    <div class="skill-tags">
+                    <h3>Robotics and Software</h3>
+                    <div class="tags">
                         <span>ROS 2</span>
                         <span>Python</span>
                         <span>C++</span>
@@ -404,9 +358,8 @@
                 </div>
 
                 <div class="skill-group">
-                    <div class="skill-icon">02</div>
-                    <h3>Perception & Sensors</h3>
-                    <div class="skill-tags">
+                    <h3>Perception and Sensors</h3>
+                    <div class="tags">
                         <span>Computer Vision</span>
                         <span>OpenCV</span>
                         <span>YOLO</span>
@@ -417,9 +370,8 @@
                 </div>
 
                 <div class="skill-group">
-                    <div class="skill-icon">03</div>
                     <h3>Embedded Systems</h3>
-                    <div class="skill-tags">
+                    <div class="tags">
                         <span>C</span>
                         <span>C++</span>
                         <span>ESP32</span>
@@ -431,9 +383,8 @@
                 </div>
 
                 <div class="skill-group">
-                    <div class="skill-icon">04</div>
                     <h3>Engineering Tools</h3>
-                    <div class="skill-tags">
+                    <div class="tags">
                         <span>SolidWorks</span>
                         <span>FreeCAD</span>
                         <span>Docker</span>
@@ -444,49 +395,34 @@
 
             </div>
         </div>
+
     </section>
 
 
     <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-        <div class="container contact-inner">
+    <section class="section container contact-section" id="contact">
 
-            <span class="section-label">05 / GET IN TOUCH</span>
-
-            <h2>
-                Interested in working<br>
-                on something <span class="accent">together?</span>
-            </h2>
-
-            <p>
-                I'm always interested in robotics, autonomous systems
-                and engineering opportunities.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="https://www.linkedin.com/in/joakimunha/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="button button-primary">
-                    Connect on LinkedIn ↗
-                </a>
-
-                <a href="https://github.com/Joa-Un"
-                   target="_blank" rel="noopener noreferrer"
-                   class="button button-secondary">
-                    GitHub ↗
-                </a>
-            </div>
+        <div class="section-heading">
+            <span class="section-label">05 / CONTACT</span>
+            <h2>Contact</h2>
         </div>
+
+        <div class="contact-links">
+            <a href="https://github.com/Joa-Un"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://www.linkedin.com/in/joakimunha/"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
     </section>
 
 </main>
 
 
 <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container">
         <span>© 2026 Joakim Unha</span>
-        <span>Built with HTML & CSS</span>
-        <a href="#">Back to top ↑</a>
     </div>
 </footer>
 
