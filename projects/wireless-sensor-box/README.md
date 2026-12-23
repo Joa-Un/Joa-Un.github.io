@@ -52,7 +52,7 @@ This architecture allows data from multiple sensor sources to be collected and i
 Pictures and videos of the project.
 
 ##### **Gyroscope data in ROS2**
-[![Watch the demonstration](https://img.youtube.com/vi/P-mZo09zaeE/maxresdefault.jpg)](https://youtu.be/P-mZo09zaeE)
+[Watch the demonstration on YouTube](https://youtu.be/P-mZo09zaeE)
 
 ##### **Newer version (WIP)**
 
